@@ -32,6 +32,6 @@
 ### 8. Rewrite logger
 - Overall mess
 
-### 8. Migrate to SMACV2
+### 9. Migrate to SMACV2
 - Add SMACV2 support 
 - Link: https://github.com/oxwhirl/smacv2
