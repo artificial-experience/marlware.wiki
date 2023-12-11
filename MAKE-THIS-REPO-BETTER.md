@@ -23,3 +23,15 @@
 ### 6. Fix docker
 - make this work
 - the issue with docker was raised in the pymarl repo: https://github.com/oxwhirl/pymarl/issues/157
+
+### 7. Rewrite evaluator
+- Boilerplate code
+- Bad logging
+- Overall mess
+
+### 8. Rewrite logger
+- Overall mess
+
+### 8. Migrate to SMACV2
+- Add SMACV2 support 
+- Link: https://github.com/oxwhirl/smacv2
