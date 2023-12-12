@@ -1,17 +1,23 @@
 # MARLVERSE TODO LIST
 
-### 1. Rewrite memory
+### 0. Add actors [ high priority ]
+- Implement actor - @ray.remote
+- Move actor's common parts into actor photo
+- ray compatible
+- memory parallel collecting is a must, compute is next step
+
+### 1. Rewrite memory [ high priority ]
 - get rid of inheritance
 - replay memory holds rollout trajectories
 - ray compatible
 
-~~ ### 2. Refactor Cortex ~~
-~~ - extract common stuff into core ~~
-~~ - implement child node that derives from Cortex core ~~
+### ~~2. Refactor Cortex~~
+- ~~extract common stuff into core~~
+- ~~implement child node that derives from Cortex protocol~~
 
-### 3. Refactor Tuner as Worker
-- Rename Tuner to Worker
-- Move Worker's common parts into worker core
+### 3. Add worker
+- Implement worker which job is to collect data
+- Move Worker's common parts into worker port
 - ray compatible
 
 ### 4. Implement new Tuner mechanizm
