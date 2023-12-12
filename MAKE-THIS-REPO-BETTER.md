@@ -36,5 +36,5 @@
 - Add SMACV2 support 
 - Link: https://github.com/oxwhirl/smacv2
 
-### 9. Add GPU and MPS acceleration
+### 10. Add GPU and MPS acceleration
 - once ray is integrated make sure MPS and GPU can be utilised for compute 
