@@ -5,9 +5,9 @@
 - replay memory holds rollout trajectories
 - ray compatible
 
-~~ ### 2. Refactor Cortex 
-~~ - extract common stuff into core
-~~ - implement child node that derives from Cortex core
+~~### 2. Refactor Cortex 
+~~- extract common stuff into core
+~~- implement child node that derives from Cortex core
 
 ### 3. Refactor Tuner as Worker
 - Rename Tuner to Worker
