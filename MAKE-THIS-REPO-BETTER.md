@@ -6,11 +6,14 @@
 - ray compatible
 - memory parallel collecting is a must, compute is next step
 
-- worker should be remote ( ray actor )
+- worker should be remote ( ray actor ) - wrapper
 - it should take ref to the cortex model ( ray.put(cortex) )
 - it should take N different instances of environment - can be copied
 - replay buffer should be a single instance that stores N collected shards of data from actors
 - answer the question about the seed: cortex | policy | env seed. What will happen with const seed?
+
+- env should be remote ( ray actor ) - wrapper
+- refactor SC2 environment class together with hydra stuff
 
 ### 1. Rewrite memory [ high priority ]
 - get rid of inheritance
