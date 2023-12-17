@@ -15,6 +15,8 @@
 - env should be remote ( ray actor ) - wrapper
 - refactor SC2 environment class together with hydra stuff
 
+- parameters server: https://www.youtube.com/watch?v=XjmbKkc98MA ( 1:09:30 )
+
 ### 1. Rewrite memory [ high priority ]
 - get rid of inheritance
 - replay memory holds rollout trajectories
