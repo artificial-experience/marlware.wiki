@@ -1,10 +1,16 @@
-# MARLVERSE TODO LIST
+# MARLWARE TODO LIST
 
 ### 0. Add actors [ high priority ]
 - Implement actor - @ray.remote
-- Move actor's common parts into actor photo
+- Move actor's common parts into actor proto
 - ray compatible
 - memory parallel collecting is a must, compute is next step
+
+- worker should be remote ( ray actor )
+- it should take ref to the cortex model ( ray.put(cortex) )
+- it should take N different instances of environment - can be copied
+- replay buffer should be a single instance that stores N collected shards of data from actors
+- answer the question about the seed: cortex | policy | env seed. What will happen with const seed?
 
 ### 1. Rewrite memory [ high priority ]
 - get rid of inheritance
