@@ -55,3 +55,7 @@
 
 ### 10. Add GPU and MPS acceleration
 - once ray is integrated make sure MPS and GPU can be utilised for compute 
+
+### 11. Move away from logging - Loguru
+- migrate to Loguru from logging
+- link to loguru: https://github.com/Delgan/loguru
