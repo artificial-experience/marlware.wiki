@@ -49,9 +49,9 @@
 ### 8. Rewrite logger
 - Overall mess
 
-### 9. Migrate to SMACV2
-- Add SMACV2 support 
-- Link: https://github.com/oxwhirl/smacv2
+### ~~9. Migrate to SMACV2~~
+- ~~Add SMACV2 support~~
+- ~~Link: https://github.com/oxwhirl/smacv2~~
 
 ### ~~10. Add GPU and MPS acceleration~~
 - ~~once ray is integrated make sure MPS and GPU can be utilised for compute~~ 
