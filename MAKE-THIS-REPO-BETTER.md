@@ -46,8 +46,8 @@
 - ~~Bad logging~~
 - ~~Overall mess~~
 
-### 8. Rewrite logger
-- Overall mess
+### ~~8. Rewrite logger~~
+- ~~Overall mess~~
 
 ### ~~9. Migrate to SMACV2~~
 - ~~Add SMACV2 support~~
